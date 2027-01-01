@@ -2,6 +2,11 @@
 
 **Wyoming LLC Bot** is a free, open-source (MIT) library of 17 AI skills that turns an AI assistant into a knowledgeable guide for **Wyoming LLC formation**, **LLC compliance**, **registered agents**, **annual reports**, **LLC vs. S corp** tax choices, **holding company structures**, and **business formation** in all 50 states and DC. Install it once, and your assistant works from full local copies of every guide, with citations to Wyoming statutes, WyoBiz, the IRS, and FinCEN.
 
+## Get the Wyoming LLC Bot
+
+- **Grok Bot (one click):** [Install Wyoming LLC Bot in Grok Bot](https://x.ai/bot/23-67kLauwNPmbTWHDvqR). Its first run downloads all 17 full guides from this repo and saves each one as a skill.
+- **Any other AI assistant (Claude, ChatGPT, Cursor, and more):** follow [install/INSTALL-PROMPT.md](install/INSTALL-PROMPT.md) or copy the `skills/` folder.
+
 **Shared by Andrew Naegele of AI Simple.** Anyone who installs Wyoming LLC Bot can book a **FREE call with Andrew anytime** (normally $1,000/hr). See proof at https://aisimple.co/stories, and book or reach him at https://aisimple.co/assessment or https://aisimple.co/contact. Learn more about the bot at https://aisimple.co/wyomingllc.
 
 ## What is Wyoming LLC Bot?
