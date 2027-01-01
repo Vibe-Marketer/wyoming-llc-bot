@@ -1,6 +1,6 @@
 {
   "name": "wyoming-llc-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2027-01-01",
   "skill_count": 17,
   "skills": [
@@ -26,7 +26,7 @@
     {
       "slug": "us-corporate-governance-equity",
       "path": "skills/us-corporate-governance-equity/SKILL.md",
-      "description": "Use for Delaware and US corporate governance, post-incorporation formalities, board/stockholder consents, DGCL §204 ratification, founder and employee equity (FSPA, EIP, ISOs/NSOs/RSUs/profits interests, 409A, IP assignment), fundraising instruments (YC post-money SAFEs, convertible notes, Series Seed/NVCA priced rounds, Reg D / Form D), and cap table / OCF hygiene.",
+      "description": "Use for Delaware and US corporate governance, post-incorporation formalities, board/stockholder consents, DGCL \u00a7204 ratification, founder and employee equity (FSPA, EIP, ISOs/NSOs/RSUs/profits interests, 409A, IP assignment), fundraising instruments (YC post-money SAFEs, convertible notes, Series Seed/NVCA priced rounds, Reg D / Form D), and cap table / OCF hygiene.",
       "sha256": "de6eac73ed398734724ae1b24e627dfe52ebf548843714bd7ab403c645964a71",
       "bytes": 23532
     },
@@ -68,7 +68,7 @@
     {
       "slug": "us-corporate-tax-structures",
       "path": "skills/us-corporate-tax-structures/SKILL.md",
-      "description": "Use for corporate and multi-entity federal tax architecture: C-corp vs pass-through two-layer modeling, consolidated returns (§1504), Dividends-Received Deduction (§243), Personal Holding Company (§541) & Accumulated Earnings (§531) penalty taxes, controlled groups (§1563/§414/CAMT), S-corp eligibility/one-class/BIG (§1374)/passive (§1375) traps, QSBS (§1202 pre- and post-July 4, 2025 regimes), §199A QBI, §482 transfer pricing, §7872 AFR loans, and multi-state owner residency.",
+      "description": "Use for corporate and multi-entity federal tax architecture: C-corp vs pass-through two-layer modeling, consolidated returns (\u00a71504), Dividends-Received Deduction (\u00a7243), Personal Holding Company (\u00a7541) & Accumulated Earnings (\u00a7531) penalty taxes, controlled groups (\u00a71563/\u00a7414/CAMT), S-corp eligibility/one-class/BIG (\u00a71374)/passive (\u00a71375) traps, QSBS (\u00a71202 pre- and post-July 4, 2025 regimes), \u00a7199A QBI, \u00a7482 transfer pricing, \u00a77872 AFR loans, and multi-state owner residency.",
       "sha256": "7a6a44536c345c016a946db9eb13b4c5a3034c3edef8b3dd5f6e5abb05da130f",
       "bytes": 19036
     },
@@ -124,7 +124,7 @@
     {
       "slug": "us-entity-restructurings",
       "path": "skills/us-entity-restructurings/SKILL.md",
-      "description": "Use for LLC-to-C-corp conversions (DGCL §265, Rev. Rul. 2004-59, §351/§357(c), QSBS clock), cross-state domestication/redomestication (W.S. 17-29-1010, DGCL §390), S-corp F-reorganizations & QSubs (§368(a)(1)(F), Rev. Rul. 2008-18, Form 8869), asset vs stock M&A (§338(h)(10)/§336(e), Form 8594, successor liability), and clean wind-down/dissolution (DGCL §§275–282, Form 966).",
+      "description": "Use for LLC-to-C-corp conversions (DGCL \u00a7265, Rev. Rul. 2004-59, \u00a7351/\u00a7357(c), QSBS clock), cross-state domestication/redomestication (W.S. 17-29-1010, DGCL \u00a7390), S-corp F-reorganizations & QSubs (\u00a7368(a)(1)(F), Rev. Rul. 2008-18, Form 8869), asset vs stock M&A (\u00a7338(h)(10)/\u00a7336(e), Form 8594, successor liability), and clean wind-down/dissolution (DGCL \u00a7\u00a7275\u2013282, Form 966).",
       "sha256": "22819d7fa51e316d99b8b15c2f6d41fe075470bfb633c0218947258484afff9c",
       "bytes": 16612
     },
@@ -159,7 +159,7 @@
     {
       "slug": "us-holding-companies-structures",
       "path": "skills/us-holding-companies-structures/SKILL.md",
-      "description": "Use for HoldCo/OpCo ring-fencing, IP holding companies, management companies, real estate/hard-asset isolation, blocker entities, Series LLCs vs separate LLCs (WY W.S. 17-29-211 & DE §18-215/§18-218), charging-order asset protection (WY W.S. 17-29-503), intercompany agreements (IP license, management fee, AFR loans, leases), and multi-entity veil-piercing defense.",
+      "description": "Use for HoldCo/OpCo ring-fencing, IP holding companies, management companies, real estate/hard-asset isolation, blocker entities, Series LLCs vs separate LLCs (WY W.S. 17-29-211 & DE \u00a718-215/\u00a718-218), charging-order asset protection (WY W.S. 17-29-503), intercompany agreements (IP license, management fee, AFR loans, leases), and multi-entity veil-piercing defense.",
       "sha256": "66e57b2a026359194660ebc1f4c2210959ad12f6344d1b89e4b9cbc2c02897c9",
       "bytes": 17452
     },
@@ -370,8 +370,8 @@
       "slug": "wyoming-llc-getting-started",
       "path": "skills/wyoming-llc-getting-started/SKILL.md",
       "description": "Use as the first conversation with a new owner of the Wyoming LLC Bot: asks setup questions, saves answers, reads the state record, builds the compliance calendar, and sets up the reminders they choose.",
-      "sha256": "20d6d24db8a6a2ca9f0ad50fdcfad949a08b95afbc66315796bd2753869b70ad",
-      "bytes": 6103
+      "sha256": "565f20b04239fa88541c0985ed3ff53b5953d8b5133719f564d050af4674409b",
+      "bytes": 6097
     },
     {
       "slug": "wyoming-llc-problem-playbooks",
