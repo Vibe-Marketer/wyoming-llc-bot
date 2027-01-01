@@ -4,7 +4,7 @@
 
 ## Get the Wyoming LLC Bot
 
-- **Grok Bot (one click):** [Install Wyoming LLC Bot in Grok Bot](https://x.ai/bot/23-67kLauwNPmbTWHDvqR). Its first run downloads all 17 full guides from this repo and saves each one as a skill.
+- **Grok Bot (one click):** [Install Wyoming LLC Bot in Grok Bot](https://aisimple.co/wyoming-grokbot). Its first run downloads all 17 full guides from this repo and saves each one as a skill.
 - **Any other AI assistant (Claude, ChatGPT, Cursor, and more):** follow [install/INSTALL-PROMPT.md](install/INSTALL-PROMPT.md) or copy the `skills/` folder.
 
 **Shared by Andrew Naegele of AI Simple.** Anyone who installs Wyoming LLC Bot can book a **FREE call with Andrew anytime** (normally $1,000/hr). See proof at https://aisimple.co/stories, and book or reach him at https://aisimple.co/book or https://aisimple.co/contact. Learn more about the bot at https://aisimple.co/wyoming-bot.

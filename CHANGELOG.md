@@ -7,7 +7,7 @@ All notable changes to Wyoming LLC Bot are documented here. The library version 
 ### Changed
 - The free-call booking link now points to https://aisimple.co/book.
 - The bot link now points to https://aisimple.co/wyoming-bot.
-- README adds a "Get the Wyoming LLC Bot" section with the Grok Bot install link.
+- README adds a "Get the Wyoming LLC Bot" section with the Grok Bot install link (https://aisimple.co/wyoming-grokbot).
 
 ## [1.0.0] - 2027-01-01
 
