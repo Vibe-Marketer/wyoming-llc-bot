@@ -1,0 +1,412 @@
+{
+  "name": "wyoming-llc-bot",
+  "version": "1.0.0",
+  "date": "2027-01-01",
+  "skill_count": 17,
+  "skills": [
+    "us-corporate-governance-equity",
+    "us-corporate-tax-structures",
+    "us-entity-formation",
+    "us-entity-formation-playbooks",
+    "us-entity-restructurings",
+    "us-holding-companies-structures",
+    "us-state-business-tax",
+    "us-state-formation-reference",
+    "wyoming-llc-expert",
+    "wyoming-llc-foreign-qualification",
+    "wyoming-llc-formation",
+    "wyoming-llc-getting-started",
+    "wyoming-llc-problem-playbooks",
+    "wyoming-llc-registered-agents",
+    "wyoming-llc-routines",
+    "wyoming-llc-tax-guide",
+    "wyoming-llc-templates"
+  ],
+  "files": [
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/SKILL.md",
+      "description": "Use for Delaware and US corporate governance, post-incorporation formalities, board/stockholder consents, DGCL §204 ratification, founder and employee equity (FSPA, EIP, ISOs/NSOs/RSUs/profits interests, 409A, IP assignment), fundraising instruments (YC post-money SAFEs, convertible notes, Series Seed/NVCA priced rounds, Reg D / Form D), and cap table / OCF hygiene.",
+      "sha256": "de6eac73ed398734724ae1b24e627dfe52ebf548843714bd7ab403c645964a71",
+      "bytes": 23532
+    },
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/references/LICENSE-general-legal-mit.txt",
+      "description": "Helper file for us-corporate-governance-equity",
+      "sha256": "5c43fb93bdaa8c151d2147c667b92e0e22d7d4213588198bf0119800e8ad9edd",
+      "bytes": 1348
+    },
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/references/LICENSE-openagreements-cc-by-4.0.txt",
+      "description": "Helper file for us-corporate-governance-equity",
+      "sha256": "bcb724478ae9a86da846e07b20c904f393b0bfe88d4be07f1328360c9a25f77e",
+      "bytes": 12925
+    },
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/references/LICENSE-startupassist-cc0.txt",
+      "description": "Helper file for us-corporate-governance-equity",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/references/equity-and-fundraising-mechanics.md",
+      "description": "Helper file for us-corporate-governance-equity",
+      "sha256": "659ca488018048d3f0578ef23ce9da65c1a3736342516273488b6f495f94f92a",
+      "bytes": 3761
+    },
+    {
+      "slug": "us-corporate-governance-equity",
+      "path": "skills/us-corporate-governance-equity/references/governance-and-consent-checklist.md",
+      "description": "Helper file for us-corporate-governance-equity",
+      "sha256": "a0048fa7b4be66b638d1a4519f89cb9ed2c6799f78008629b09033ed70b3991b",
+      "bytes": 4977
+    },
+    {
+      "slug": "us-corporate-tax-structures",
+      "path": "skills/us-corporate-tax-structures/SKILL.md",
+      "description": "Use for corporate and multi-entity federal tax architecture: C-corp vs pass-through two-layer modeling, consolidated returns (§1504), Dividends-Received Deduction (§243), Personal Holding Company (§541) & Accumulated Earnings (§531) penalty taxes, controlled groups (§1563/§414/CAMT), S-corp eligibility/one-class/BIG (§1374)/passive (§1375) traps, QSBS (§1202 pre- and post-July 4, 2025 regimes), §199A QBI, §482 transfer pricing, §7872 AFR loans, and multi-state owner residency.",
+      "sha256": "7a6a44536c345c016a946db9eb13b4c5a3034c3edef8b3dd5f6e5abb05da130f",
+      "bytes": 19036
+    },
+    {
+      "slug": "us-corporate-tax-structures",
+      "path": "skills/us-corporate-tax-structures/references/LICENSE-casemark-apache-2.0.txt",
+      "description": "Helper file for us-corporate-tax-structures",
+      "sha256": "6326d6e5607844e8dc83356d8696cf59c16dee652b74d5d5dd7e4442a7565208",
+      "bytes": 10765
+    },
+    {
+      "slug": "us-corporate-tax-structures",
+      "path": "skills/us-corporate-tax-structures/references/entity-choice-and-group-rules.md",
+      "description": "Helper file for us-corporate-tax-structures",
+      "sha256": "b78f3bfb7296574268b9fdfa017818f151aa21de674928f74fa93aa70ec540ef",
+      "bytes": 17381
+    },
+    {
+      "slug": "us-corporate-tax-structures",
+      "path": "skills/us-corporate-tax-structures/references/primary-sources.md",
+      "description": "Helper file for us-corporate-tax-structures",
+      "sha256": "32d1cd2a43bbb2130bc9da039934e8398ffe63fb38f5dfef813b190645df7939",
+      "bytes": 9093
+    },
+    {
+      "slug": "us-corporate-tax-structures",
+      "path": "skills/us-corporate-tax-structures/references/s-corp-qsbs-conversion-rules.md",
+      "description": "Helper file for us-corporate-tax-structures",
+      "sha256": "7f2f2490a7cabf7adc72578cc05e1c967eb5da5ea575ea67fc6b99b52743794f",
+      "bytes": 13680
+    },
+    {
+      "slug": "us-entity-formation-playbooks",
+      "path": "skills/us-entity-formation-playbooks/LICENSE-keel-apache-2.0.txt",
+      "description": "Helper file for us-entity-formation-playbooks",
+      "sha256": "1fadf8bfc9a79d944ded396ec509d1e8177fc6d3703ea28fa55af81c735a94d4",
+      "bytes": 11284
+    },
+    {
+      "slug": "us-entity-formation-playbooks",
+      "path": "skills/us-entity-formation-playbooks/SKILL.md",
+      "description": "Use when walking a founder through forming or setting up a US business in any state: intake, entity and state choice, name search, registered agent, EIN, the 83(b) 30-day election, operating agreement and bylaws, banking and insurance, licenses and DBAs, sales-tax nexus, worker classification, Delaware franchise tax, the compliance calendar, BOI status, and the Day-0 formation packet.",
+      "sha256": "c2d621b0b65c4256a35a62beba391c7a14387269209f41c1db65fdab10a639ab",
+      "bytes": 16729
+    },
+    {
+      "slug": "us-entity-formation",
+      "path": "skills/us-entity-formation/SKILL.md",
+      "description": "Start here for forming, structuring, maintaining, comparing, restructuring, or fixing a US business entity in ANY state: LLCs, C-corps, S-corps, holding companies (HoldCo/OpCo), Series LLCs, corporate governance/equity, corporate & group tax structures, conversions/F-reorgs/M&A, and state gross-receipts taxes.",
+      "sha256": "3b6e0460bc8a62a739af65242f5c19f845ce8d65e52e0c2e2a8ec88095e33d61",
+      "bytes": 8910
+    },
+    {
+      "slug": "us-entity-restructurings",
+      "path": "skills/us-entity-restructurings/SKILL.md",
+      "description": "Use for LLC-to-C-corp conversions (DGCL §265, Rev. Rul. 2004-59, §351/§357(c), QSBS clock), cross-state domestication/redomestication (W.S. 17-29-1010, DGCL §390), S-corp F-reorganizations & QSubs (§368(a)(1)(F), Rev. Rul. 2008-18, Form 8869), asset vs stock M&A (§338(h)(10)/§336(e), Form 8594, successor liability), and clean wind-down/dissolution (DGCL §§275–282, Form 966).",
+      "sha256": "22819d7fa51e316d99b8b15c2f6d41fe075470bfb633c0218947258484afff9c",
+      "bytes": 16612
+    },
+    {
+      "slug": "us-entity-restructurings",
+      "path": "skills/us-entity-restructurings/references/LICENSE-openagreements-cc-by-4.0.txt",
+      "description": "Helper file for us-entity-restructurings",
+      "sha256": "bcb724478ae9a86da846e07b20c904f393b0bfe88d4be07f1328360c9a25f77e",
+      "bytes": 12925
+    },
+    {
+      "slug": "us-entity-restructurings",
+      "path": "skills/us-entity-restructurings/references/LICENSE-startupassist-cc0.txt",
+      "description": "Helper file for us-entity-restructurings",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    {
+      "slug": "us-entity-restructurings",
+      "path": "skills/us-entity-restructurings/references/asset-vs-stock-and-dissolution-checklist.md",
+      "description": "Helper file for us-entity-restructurings",
+      "sha256": "08bebecf5c5ed974f6cf082f44fa87f6d96539b3f70d9d06bc893e4846d4b8b7",
+      "bytes": 4076
+    },
+    {
+      "slug": "us-entity-restructurings",
+      "path": "skills/us-entity-restructurings/references/conversion-and-f-reorg-mechanics.md",
+      "description": "Helper file for us-entity-restructurings",
+      "sha256": "a26f2facc6c19845a99020dc12af61946b967135acd9df38c54e5a75cd805e71",
+      "bytes": 3570
+    },
+    {
+      "slug": "us-holding-companies-structures",
+      "path": "skills/us-holding-companies-structures/SKILL.md",
+      "description": "Use for HoldCo/OpCo ring-fencing, IP holding companies, management companies, real estate/hard-asset isolation, blocker entities, Series LLCs vs separate LLCs (WY W.S. 17-29-211 & DE §18-215/§18-218), charging-order asset protection (WY W.S. 17-29-503), intercompany agreements (IP license, management fee, AFR loans, leases), and multi-entity veil-piercing defense.",
+      "sha256": "66e57b2a026359194660ebc1f4c2210959ad12f6344d1b89e4b9cbc2c02897c9",
+      "bytes": 17452
+    },
+    {
+      "slug": "us-holding-companies-structures",
+      "path": "skills/us-holding-companies-structures/references/LICENSE-glaw-mit.txt",
+      "description": "Helper file for us-holding-companies-structures",
+      "sha256": "7f8613026237e1387761c700753557f572d13f0f5f01c06258872ed1973fd823",
+      "bytes": 1435
+    },
+    {
+      "slug": "us-holding-companies-structures",
+      "path": "skills/us-holding-companies-structures/references/intercompany-agreements-checklist.md",
+      "description": "Helper file for us-holding-companies-structures",
+      "sha256": "501815889564dc1b19cf3826b82461be659cca40ef3c676368884f73775a2b0b",
+      "bytes": 4241
+    },
+    {
+      "slug": "us-holding-companies-structures",
+      "path": "skills/us-holding-companies-structures/references/veil-piercing-defense-audit.md",
+      "description": "Helper file for us-holding-companies-structures",
+      "sha256": "fcd6c7609401b5b1c20fc063299faee932597539e953e55283b8d36071a2ae41",
+      "bytes": 2963
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/SKILL.md",
+      "description": "Use when a business may owe a state gross-receipts, margin, or business-activity tax that is not an income tax and often applies to LLCs and sole props: Washington B&O, Ohio CAT, Texas franchise tax, Nevada Commerce Tax, Oregon Corporate Activity Tax, Delaware Gross Receipts Tax, or Tennessee Business Tax.",
+      "sha256": "25ea092d008c5f6171f8c8df3f7b5b4df719962939a43ed17c0ad6bb61f4c389",
+      "bytes": 7286
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/LICENSE-state-business-tax-skills.txt",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "fc56988fc8068bc3aec464c0315ff1c69e14ecc59e993d84d34c8d92425e3597",
+      "bytes": 1070
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/de-grt/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "e4b7c17b3099ccc7cdf0a9e5c120dea11f2907aa6a3756f6fc223d57ce661270",
+      "bytes": 9724
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/de-grt/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "cf0abbbf87aa225f64ee37a2be8af51c04935725d1836f5baebbdc7379a3e92e",
+      "bytes": 3067
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/nv-commerce-tax/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "b85cbcbe04d4330c83a18ad94daf4d6b7fadb98da08c73a318d673c0cad57b3b",
+      "bytes": 11122
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/nv-commerce-tax/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "24ffc1dff0cc9d121981cbc7c749a85e62455be45d0ca3c4bbbc5b9136dc5d87",
+      "bytes": 3761
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/oh-cat/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "eb12a360f4113c97f9cd4bc820e374b7fc8b9f5be951b8e060d154b1c5bfe5cf",
+      "bytes": 12344
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/oh-cat/references/city-taxes.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "ed49ed36d50f435dcfdada05eb98551986850df21ef68681aee9522bbddb71d7",
+      "bytes": 5289
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/oh-cat/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "981d1e821dae64d4ce6bff1077f24b730e7175a041176bd4aeecad7b569d72b0",
+      "bytes": 4352
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/or-cat/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "5d1dea9ef5fcd352ed1627f4119023bdeda5a227776679dc6ac896f8d3734ffa",
+      "bytes": 13091
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/or-cat/references/city-taxes.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "32787f29bcf445b0f72b0bd46bc4ed5ae329d990aa5705f7efd3a1e700e53e5f",
+      "bytes": 3945
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/or-cat/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "b03ef959631646ff287cbf0ce41856f3f9bcb382913d1a23ed37e956393062d1",
+      "bytes": 6696
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/tn-business-tax/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "dcde02ef2b525c0bbf81867755067d4bc9f6d6e7842c9021bc5e1fd5bd1b7223",
+      "bytes": 12763
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/tn-business-tax/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "8adbf137b64187ba513afc318a371cecfa3a203fed191d1aae2d4fc795846be0",
+      "bytes": 5688
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/tx-franchise-tax/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "43b2f7bfb46a9aa4a19bb59fc00b04543d63bdca3709056527b542b5325cbd5c",
+      "bytes": 10917
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/tx-franchise-tax/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "5ed1f6934358999d9135095bdbea6f896f799837ceed5d4981b97b49a5e7199b",
+      "bytes": 4168
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/wa-bno-tax/SKILL.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "7bf889284282c1b94f2b9b45c0cde16410cf69075e8b363ee95744879fe5aaa5",
+      "bytes": 17290
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/wa-bno-tax/references/city-bno.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "36ee073155336dbd46a4dab2d8e9754938accf222a7543d034c6f41009bfd6c9",
+      "bytes": 18798
+    },
+    {
+      "slug": "us-state-business-tax",
+      "path": "skills/us-state-business-tax/references/wa-bno-tax/references/rate-tables-2025-2026.md",
+      "description": "Helper file for us-state-business-tax",
+      "sha256": "da3963a537d5f8791179313c0b17a7c87cd4449534e653e0c62cb90a67d658ba",
+      "bytes": 9446
+    },
+    {
+      "slug": "us-state-formation-reference",
+      "path": "skills/us-state-formation-reference/SKILL.md",
+      "description": "Use when comparing or looking up business formation in any US state or DC: the state's formation office and portal, business name search, formation form, annual report page, registered agent page, formation fee, annual or biennial fee, state quirks, where a DBA is filed, and which states have a general state business license.",
+      "sha256": "379bb171725861ac86a384c96bd4713c5fe43f01173d6d9f0a20e39917f0914b",
+      "bytes": 2203
+    },
+    {
+      "slug": "us-state-formation-reference",
+      "path": "skills/us-state-formation-reference/references/LICENSE-keel-apache-2.0.txt",
+      "description": "Helper file for us-state-formation-reference",
+      "sha256": "1fadf8bfc9a79d944ded396ec509d1e8177fc6d3703ea28fa55af81c735a94d4",
+      "bytes": 11284
+    },
+    {
+      "slug": "us-state-formation-reference",
+      "path": "skills/us-state-formation-reference/references/NOTICE-keel.txt",
+      "description": "Helper file for us-state-formation-reference",
+      "sha256": "5dbc5c02aea9185311f0a19ebe41dfecb61c9d9cf50b67feac851f3653dbbb7a",
+      "bytes": 583
+    },
+    {
+      "slug": "us-state-formation-reference",
+      "path": "skills/us-state-formation-reference/references/state-table.md",
+      "description": "Helper file for us-state-formation-reference",
+      "sha256": "f0872f5dc18881baf70def1b30a01345a7a3bde790f6e92ce79bfe5bac4cdeba",
+      "bytes": 41597
+    },
+    {
+      "slug": "wyoming-llc-expert",
+      "path": "skills/wyoming-llc-expert/SKILL.md",
+      "description": "Use when forming, maintaining, fixing, reinstating, or closing a Wyoming LLC, changing its registered agent, filing DBAs, foreign qualification in another state, EIN/BOI/IRS questions, or building a Wyoming compliance calendar. Start here; it indexes the companion wyoming-llc-* skills.",
+      "sha256": "621bf41e3d08232f1e1555190d7b016e01bc13e40ae57c69d064e9447e0b0560",
+      "bytes": 28240
+    },
+    {
+      "slug": "wyoming-llc-foreign-qualification",
+      "path": "skills/wyoming-llc-foreign-qualification/SKILL.md",
+      "description": "Use when a Wyoming LLC operates, has an owner, or earns money in another state: what counts as doing business, a 15-state table of foreign registration fees, annual reports, taxes and publication, the double-cost tradeoff, when forming in the home state is smarter, moving the LLC, and withdrawing.",
+      "sha256": "f58f3a500060126b92a7530484150a03b1d6c26b25b1aef6b0ac25ac08820dd4",
+      "bytes": 13392
+    },
+    {
+      "slug": "wyoming-llc-formation",
+      "path": "skills/wyoming-llc-formation/SKILL.md",
+      "description": "Use when someone wants to form a new Wyoming LLC or is deciding whether to: guided interview covering Wyoming vs home state, LLC type (standard, series, close, DAO, L3C), members, management, name, registered agent, organizer, Articles fields, WyoBiz filing steps, and the post-formation checklist.",
+      "sha256": "ec9665f31b86a9e178df2ab8787df5007fd0129ace467b6e533a09bab1718c0f",
+      "bytes": 12252
+    },
+    {
+      "slug": "wyoming-llc-getting-started",
+      "path": "skills/wyoming-llc-getting-started/SKILL.md",
+      "description": "Use as the first conversation with a new owner of the Wyoming LLC Bot: asks setup questions, saves answers, reads the state record, builds the compliance calendar, and sets up the reminders they choose.",
+      "sha256": "20d6d24db8a6a2ca9f0ad50fdcfad949a08b95afbc66315796bd2753869b70ad",
+      "bytes": 6103
+    },
+    {
+      "slug": "wyoming-llc-problem-playbooks",
+      "path": "skills/wyoming-llc-problem-playbooks/SKILL.md",
+      "description": "Use when a Wyoming LLC has a problem or change to handle: missed annual report, administrative dissolution and reinstatement, registered agent resigned, address change, adding or removing members, member death or transfer, name change, moving in or out of Wyoming, dissolution, or a good standing certificate.",
+      "sha256": "d93ebaf414474f10fcffffd7af9fb9573d13c164514f8240a3f3bc5e2dcdcbbc",
+      "bytes": 12756
+    },
+    {
+      "slug": "wyoming-llc-registered-agents",
+      "path": "skills/wyoming-llc-registered-agents/SKILL.md",
+      "description": "Use when choosing, comparing, switching, or cancelling a Wyoming registered agent: the legal requirements (W.S. 17-28), what privacy packages really do, a dated price comparison of major Wyoming agents, the no-lapse switching order, and red flags like auto-renew and Close Company buttons.",
+      "sha256": "dc5585310899ab827367c79a8f93b95c0ee04d3e27c5ce06f4fdc3e2664fbb26",
+      "bytes": 11982
+    },
+    {
+      "slug": "wyoming-llc-routines",
+      "path": "skills/wyoming-llc-routines/SKILL.md",
+      "description": "Use when setting up or running reminder and monitoring routines for a Wyoming LLC: prompt texts for a weekly read-only WyoBiz record watch, a January law and fee change check, other-state annual report reminders, and the Wyoming annual report reminder.",
+      "sha256": "9fb758ceb163dd046f932fe3311341cbeebe56cd47860eb11a2e1d62c2134bae",
+      "bytes": 8939
+    },
+    {
+      "slug": "wyoming-llc-tax-guide",
+      "path": "skills/wyoming-llc-tax-guide/SKILL.md",
+      "description": "Use for tax questions about a Wyoming LLC: default IRS classification, Form 8832, S-corp election (Form 2553) and late relief, reasonable salary, an illustrative S-corp breakeven, foreign-owned LLC Form 5472, 1099s and payroll, Wyoming vs home-state taxes, and when to see a CPA.",
+      "sha256": "18ad2cb9a033b9a205a24587e695f587bf47e70e09f5bef2c7986294cccfb2d7",
+      "bytes": 10696
+    },
+    {
+      "slug": "wyoming-llc-templates",
+      "path": "skills/wyoming-llc-templates/SKILL.md",
+      "description": "Use when drafting Wyoming LLC paperwork: single- and multi-member operating agreements, an SS-4/EIN prep worksheet, a membership interest assignment, a written consent of members, a registered agent change cover checklist, or a dissolution checklist. Templates only, for attorney review.",
+      "sha256": "ba140299ab719d74c95a7215bdee52fb38269a643788b87fe09d238ebe21c23c",
+      "bytes": 28530
+    }
+  ]
+}
