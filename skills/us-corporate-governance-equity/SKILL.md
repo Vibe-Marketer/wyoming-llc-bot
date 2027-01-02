@@ -17,7 +17,7 @@ Attorney-grade operational playbook for Delaware C-corporations (and general US 
 2. **No sensitive PII:** Never ask for, type, or store SSNs, ITINs, or full bank/card numbers. Use `[TIN]` placeholders.
 3. **Not legal or tax advice:** Label every draft **"Template only — not legal advice; have a licensed attorney review."** Escalate multi-founder disputes, § 409A failures, securities violations, and § 204 ratifications to corporate counsel.
 4. **Live verification:** Re-check official state fee schedules (e.g., Delaware Division of Corporations, SEC EDGAR, state blue-sky fees) for any figure marked `(RV)` before quoting or paying.
-5. **Precedence:** Where any figure conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 2026 1099-NEC $2,000 threshold), the Wyoming library controls.
+5. **Precedence:** Where any figure conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 1099-NEC threshold of $2,000 for 2026 payments and $2,100 for 2027 payments), the Wyoming library controls.
 
 ---
 

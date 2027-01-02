@@ -65,7 +65,7 @@ Details and elections: `wyoming-llc-tax-guide`, `us-entity-formation-playbooks`,
 ## Federal basics (Wyoming library, verified Nov 15, 2026)
 - **EIN:** free from the IRS.
 - **BOI:** FinCEN's final rule, effective Aug 14, 2026, exempts all US-formed companies. Only foreign-formed entities registered in a US state report. Re-check https://www.fincen.gov/boi.
-- **1099-NEC threshold:** $2,000 for 2026 payments. Keel says $600, which is outdated.
+- **1099-NEC threshold:** $2,000 for 2026 payments; **$2,100** for 2027 payments (Rev. Proc. 2026-35 sec. 3.52, checked Jan 2, 2027). Keel says $600, which is outdated.
 - **TX franchise tax:** $2.65M no-tax-due threshold for 2026–27; below-threshold entities still file PIR/OIR (No Tax Due report ended 2024).
 
 ## How to answer

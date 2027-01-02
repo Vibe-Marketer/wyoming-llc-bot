@@ -50,7 +50,7 @@ Checked against IRS, SSA, and state pages on Nov 15, 2026. This is general educa
 - **Risk:** paying $0 salary while taking distributions is a common audit target. The IRS can reclassify distributions as wages and add penalties.
 
 ## 5. Rough breakeven math (ILLUSTRATIVE ONLY: not advice, numbers simplified)
-Assume a single-member LLC with **$100,000 net profit**, an owner with no other wages, and a 2026 Social Security wage base of **$184,500** (https://www.ssa.gov/oact/cola/cbb.html). Self-employment tax is 15.3%, made up of 12.4% Social Security and 2.9% Medicare, applied to 92.35% of net earnings (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes).
+Assume a single-member LLC with **$100,000 net profit**, an owner with no other wages, and a 2026 Social Security wage base of **$184,500** (https://www.ssa.gov/oact/cola/cbb.html). The 2027 Social Security wage base is **$192,300** (SSA 2027 COLA fact sheet, checked Jan 2, 2027: https://www.ssa.gov/news/en/cola/factsheets/2027.html). Self-employment tax is 15.3%, made up of 12.4% Social Security and 2.9% Medicare, applied to 92.35% of net earnings (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes).
 
 | | Default (disregarded) | S-corp with $50,000 salary |
 |---|---|---|
@@ -84,7 +84,7 @@ Caveats the bot must state:
 
 ## 7. 1099s and payroll basics
 - **Collect a W-9** from every contractor before paying (https://www.irs.gov/forms-pubs/about-form-w-9).
-- **Form 1099-NEC** threshold: **$600** for payments made through 2025; **$2,000** for payments made in **2026**; inflation-adjusted after 2026.
+- **Form 1099-NEC** threshold: **$600** for payments made through 2025; **$2,000** for payments made in **2026**; **$2,100** for payments made in **2027**. Section 6041A uses the dollar amount in effect under section 6041(a), and Rev. Proc. 2026-35 sets that amount at $2,100 for payments made in calendar year 2027 (checked Jan 2, 2027).
   - Send to the contractor and file with the IRS by **Jan 31**.
   - E-filing is mandatory when you file 10 or more information returns in total.
   - Sources: https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return ; https://www.irs.gov/pub/irs-pdf/i1099mec.pdf

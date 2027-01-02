@@ -202,7 +202,7 @@ The safety rules above apply to everything below. Facts were checked against off
   - File **Form 5472 attached to a pro forma Form 1120** (name, address, items B and E) by the 1120 due date.
   - Fax 855-887-7737 (300 DPI or higher) or mail to IRS, 1973 Rulon White Blvd, M/S 6112, Attn: PIN Unit, Ogden, UT 84201. Write "Foreign-owned U.S. DE" across the top of the 1120. Extend with Form 7004 sent to the same fax/address (verified in i5472, Rev. 12/2024). Details: **`wyoming-llc-tax-guide` skill**.
   - Penalty: **$25,000** per failure, plus $25,000 per 30 days if not fixed within 90 days of IRS notice. https://www.irs.gov/instructions/i5472
-- **Payroll and 1099s (2026):** 1099-NEC threshold is $2,000 for 2026 payments; Social Security wage base $184,500. Details: `wyoming-llc-tax-guide` skill.
+- **Payroll and 1099s:** 1099-NEC threshold is $2,000 for 2026 payments and **$2,100** for 2027 payments (Rev. Proc. 2026-35, checked Jan 2, 2027). Social Security wage base is $184,500 for 2026 and **$192,300** for 2027 (SSA, checked Jan 2, 2027). Details: `wyoming-llc-tax-guide` skill.
 - **BOI / FinCEN (verified Nov 15, 2026 on fincen.gov; re-check yearly):**
   - FinCEN's final rule, effective **Aug 14, 2026**, permanently exempts **all US-formed companies**, so a WY LLC files **no BOI report**.
   - Only foreign-formed entities registered in a US state report, and they don't report US persons.
@@ -241,7 +241,7 @@ Fill this in from the WyoBiz record and the owner's answers.
 | Mar 15 / Apr 15 (calendar year) | Federal returns: 1065 (multi-member) / owner's 1040 (single) / 1120 + 5472 (foreign-owned) | IRS |
 | 2 months 15 days into tax year | Form 2553 deadline if electing S-corp | i2553 |
 | Home/operating-state dates | Per state; see the `wyoming-llc-foreign-qualification` table (e.g., FL May 1; GA Jan 1–Apr 1; TX May 15; CA $800 by 15th of 4th month; NC Apr 15; PA Sept 30) | `wyoming-llc-foreign-qualification` skill |
-| Jan 31 | 1099-NEC to contractors ($2,000 threshold for 2026 payments); W-2s if payroll | `wyoming-llc-tax-guide` skill |
+| Jan 31 | 1099-NEC to contractors ($2,000 threshold for 2026 payments; $2,100 for 2027 payments); W-2s if payroll | `wyoming-llc-tax-guide` skill |
 | Every Monday | Weekly WyoBiz record watch (read-only) | `wyoming-llc-routines` skill (a) |
 | Early January | Law and fee change check against official sources | `wyoming-llc-routines` skill (b) |
 | During any RA change or reinstatement | Twice-weekly record watch until it's resolved | `wyoming-llc-routines` skill (a) |

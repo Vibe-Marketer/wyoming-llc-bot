@@ -23,7 +23,7 @@
 8. File **Certificate / Articles of Dissolution** (for DE corps, include **2026 DGCL § 275(i)** Secretary of State service-of-process forwarding address).
 9. Execute creditor notice & reserve process (DGCL § 280 safe harbor or § 281(b) Plan of Distribution).
 10. Collect receivables, liquidate/assign remaining assets, terminate SaaS/leases/contracts.
-11. File **final** federal and state income tax returns (check "Final Return"), final payroll returns (941/940/W-2/1099-NEC — $2,000 threshold for 2026), and Forms 1099-DIV for corporate liquidating distributions.
+11. File **final** federal and state income tax returns (check "Final Return"), final payroll returns (941/940/W-2/1099-NEC — $2,000 threshold for 2026 payments; $2,100 for 2027 payments), and Forms 1099-DIV for corporate liquidating distributions.
 12. Obtain state tax clearance certificates, file **Certificates of Withdrawal** in every foreign-qualified state, and close state sales/payroll tax accounts.
 13. Pay or reserve for all valid claims, then distribute remaining net assets strictly per charter/Operating Agreement waterfall.
 14. **LAST:** Cancel registered agent ONLY after state portals confirm status = Dissolved / Withdrawn.

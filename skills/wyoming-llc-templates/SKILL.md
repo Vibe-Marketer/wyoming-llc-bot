@@ -437,7 +437,7 @@ This consent may be signed in counterparts and electronically. It is filed with 
 **4. Final taxes and accounts**
 - [ ] Final federal return marked **final**: Form 1065 / 1120-S / 1120, or the owner's final Schedule C
 - [ ] Final payroll: Forms 941/944 and 940 marked final, plus W-2/W-3
-- [ ] Final 1099-NEC/MISC for contractors ($2,000 threshold for 2026 payments)
+- [ ] Final 1099-NEC/MISC for contractors ($2,000 threshold for 2026 payments; $2,100 for 2027 payments)
 - [ ] Close the IRS business account (letter with the EIN; https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business)
 - [ ] Foreign-owned single-member LLC: final Form 5472 + pro forma 1120
 - [ ] WY sales and use tax account closed (https://revenue.wyo.gov/), if one exists
