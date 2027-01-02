@@ -15,7 +15,7 @@ Senior tax-architect playbook for multi-entity founders, holding companies, C-co
 2. **No sensitive PII:** Never ask for, type, or store SSNs, ITINs, or full bank/card numbers. Use `[TIN]` placeholders.
 3. **Not tax or legal advice:** Every tax model or structural memo is an analytical brief for a licensed **CPA or tax attorney** to review and sign off on before execution.
 4. **Date every rate & verify live:** Re-check IRS Rev. Procs. and state revenue portals for any figure marked `(RV)` (including 2027+ inflation-adjusted brackets, post-2026 QSBS indexing, and current AFR tables).
-5. **Precedence:** Where any rule conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 2026 1099-NEC $2,000 threshold; TX franchise tax $2.65M threshold for 2026–27 with PIR/OIR required below threshold), the Wyoming library controls.
+5. **Precedence:** Where any rule conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 1099-NEC threshold of $2,000 for 2026 payments and $2,100 for 2027 payments; TX franchise tax $2.65M threshold for 2026–27 with PIR/OIR required below threshold), the Wyoming library controls.
 
 ---
 
@@ -32,11 +32,18 @@ Let `t_c = 0.21` (federal C-corp rate), `t_d = 0.238` (top 20% qualified dividen
   - **Break-even payout `p`** against 29.6% pass-through (with 199A): `p = (0.296 - 0.21) / 0.18802 = 45.7%`. Against 37% (no 199A): `p = 85.1%`.
 - **Exit layer:** A C-corp **stock sale** with **QSBS (§ 1202)** can reduce federal exit tax to **0%**; a C-corp **asset sale** triggers catastrophic double taxation (~39.8%+ federal). Pass-throughs allow single-layer capital gain on an asset sale (which buyers prefer for stepped-up basis).
 
-### 2026 Federal Baseline Figures (Checked Oct 30, 2026 — Re-verify 2027+ `(RV)`)
+### 2026 Federal Baseline Figures (Checked Oct 30, 2026)
 - **C-Corp rate:** 21% flat (IRC § 11(b)).
 - **Top individual ordinary rate (2026):** 37% above $768,700 MFJ / $640,600 Single (Rev. Proc. 2025-32).
 - **Top LTCG / Qualified Dividend rate (2026):** 20% above $613,700 MFJ / $545,500 Single (+ 3.8% NIIT above $250k MFJ / $200k Single, unindexed).
 - **§ 199A QBI Deduction (permanent under Pub. L. 119-21, sec. 70105):** 20% of QBI; 2026 thresholds **$403,500–$553,500 MFJ** / **$201,750–$276,750 Single** (widened $150k/$75k phase-in starting 2026); SSTB fields (consulting, law, health, accounting, financial services, brokerage, reputation/skill) phased out above top of range; W-2/UBIA limit (greater of 50% W-2 or 25% W-2 + 2.5% UBIA) applies above threshold; new $400 minimum deduction on >=$1,000 active QBI starting 2026.
+
+### 2027 Federal Baseline Figures (Checked Jan 2, 2027)
+Source: Rev. Proc. 2026-35, Internal Revenue Bulletin 2026-48 (https://www.irs.gov/irb/2026-48_irb; PDF https://www.irs.gov/pub/irs-irbs/irb26-48.pdf), and IRS news release IR-2026-133 (Nov. 5, 2026).
+- **C-Corp rate:** still 21% flat (IRC § 11(b)).
+- **Top individual ordinary rate (2027):** 37% above **$793,650** MFJ / **$661,375** Single / **$661,350** head of household / **$396,825** married filing separately.
+- **Top LTCG / Qualified Dividend rate (2027):** 20% above the maximum 15% rate amount: **$633,600** MFJ / **$563,200** all other individuals / **$598,400** head of household / **$316,800** married filing separately. NIIT thresholds remain unindexed.
+- **§ 199A (2027):** threshold **$416,600** and phase-in range top **$566,600** for joint returns; **$208,300** and **$283,300** for all other returns; **$208,325** and **$283,325** for married filing separately. Minimum deduction **$415** where aggregate active QBI is at least **$1,030**.
 
 ---
 
@@ -115,13 +122,13 @@ An S-corp is a **fragile federal tax election** (Form 2553), not an entity type.
 
 ## 6. QSBS (IRC § 1202) — The Founder Crown Jewel (Pre- vs. Post-July 4, 2025)
 
-**Pub. L. 119-21, sec. 70431 (enacted July 4, 2025)** created a **two-regime** QSBS landscape based on acquisition/issue date (verify 2027+ indexed figures live `(RV)`):
+**Pub. L. 119-21, sec. 70431 (enacted July 4, 2025)** created a **two-regime** QSBS landscape based on acquisition/issue date. For taxable years beginning in 2027, Rev. Proc. 2026-35 sec. 3.42 adjusts the post-July 4, 2025 amounts (checked Jan 2, 2027):
 
 | Feature | Stock Acquired/Issued <= July 4, 2025 | Stock Acquired/Issued > July 4, 2025 |
 |---|---|---|
 | **Holding Period & Exclusion** | > 5 years = **100%** exclusion (post-Sept 27, 2010 stock) | Tiered: **3 yrs = 50%**, **4 yrs = 75%**, **5+ yrs = 100%** (§ 1202(a)(5)) |
-| **Per-Issuer Exclusion Cap** | Greater of **$10M** or **10x adjusted basis** | Greater of **$15M** (indexed post-2026 `(RV)`) or **10x adjusted basis** (§ 1202(b)(4)(B)) |
-| **Aggregate Gross Assets Test** | **<= $50M** at all times before & immediately after issuance | **<= $75M** (indexed post-2026 `(RV)`) at all times before & immediately after issuance (§ 1202(d)(1)) |
+| **Per-Issuer Exclusion Cap** | Greater of **$10M** or **10x adjusted basis** | Greater of **$15M** ($15,480,000 for taxable years beginning in 2027) or **10x adjusted basis** (§ 1202(b)(4)(B)) |
+| **Aggregate Gross Assets Test** | **<= $50M** at all times before & immediately after issuance | **<= $75M** ($77,390,000 for taxable years beginning in 2027) at all times before & immediately after issuance (§ 1202(d)(1)) |
 
 ### Mandatory Qualification Tests & Killers
 1. **Domestic C-Corp at Original Issuance:** Stock issued while an S-election is active **never** becomes QSBS (even if you revoke S status later).

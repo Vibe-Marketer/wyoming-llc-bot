@@ -13,7 +13,7 @@ Senior corporate and asset-protection structuring playbook for founders running 
 2. **No sensitive PII:** Never ask for, type, or store SSNs, ITINs, or full bank/card numbers. Use `[TIN]` placeholders.
 3. **Not legal or tax advice:** Label every template **"Template only — not legal advice; have a licensed attorney review."** Multi-entity stacks, charging-order planning, and fraudulent-transfer boundaries MUST be reviewed by a licensed asset-protection / corporate attorney and CPA before execution.
 4. **Fraudulent Transfer / UVTA Hard Line:** Never restructure or transfer assets *after* a claim, demand letter, lawsuit, or insolvency has arisen — doing so violates the Uniform Voidable Transactions Act (UVTA) and exposes both the transferor and transferee to clawback and sanctions. Structure **before** clouds form.
-5. **Live verification & precedence:** Re-check state fees/statutes marked `(RV)` live. Where anything conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 2026 1099-NEC $2,000 threshold; WyoBiz annual report rules), the Wyoming library governs.
+5. **Live verification & precedence:** Re-check state fees/statutes marked `(RV)` live. Where anything conflicts with the verified Wyoming LLC library (Nov 15, 2026 — e.g., FinCEN BOI domestic exemption effective Aug 14, 2026; 1099-NEC threshold of $2,000 for 2026 payments and $2,100 for 2027 payments; WyoBiz annual report rules), the Wyoming library governs.
 
 ---
 

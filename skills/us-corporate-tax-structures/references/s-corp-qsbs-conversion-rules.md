@@ -65,7 +65,7 @@ The regime turns on the date the taxpayer acquired the stock (Pub. L. 119-21, se
 - The new holding-period tiers apply by **acquisition date**; the $75,000,000 test applies by **issue date**. For original-issue stock these coincide; check both.
 - Gain not excluded because of the percentage is "section 1202 gain" taxed as 28-percent rate gain (IRC 1(h)(4), (7)); its application to the new 50 and 75 percent tiers follows the statutory definition but no IRS guidance was located here; confirm the treatment before relying on it.
 - The 7 percent AMT preference applies only to stock acquired on or before Sept. 27, 2010 (IRC 57(a)(7)).
-- Which taxable year governs the post-2026 indexing of the $75,000,000 amount for a given issuance, and the 2027 figures, are not confirmed here; these are annual figures, so confirm the current year's amount.
+- For taxable years beginning in 2027, Rev. Proc. 2026-35 sec. 3.42 adjusts the $15,000,000 per-issuer amount in § 1202(b)(4)(B) to **$15,480,000**, and the $75,000,000 amount to **$77,390,000** (checked Jan 2, 2027; https://www.irs.gov/irb/2026-48_irb). The revenue procedure ties the $75,000,000 adjustment to the inflation-adjustment clause for those amounts. Confirm which taxable year governs a particular issuance before relying on the indexed figure.
 
 ## 6. QSBS: qualification tests
 

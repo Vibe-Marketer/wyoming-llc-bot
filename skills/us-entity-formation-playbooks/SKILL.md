@@ -185,7 +185,7 @@ If the company already exists, don't recommend a new entity. Verify and complete
   - 1099-NEC and W-2/W-3 by Jan 31
   - 940/941
   - estimated quarterly taxes (1040-ES)
-  - **1099 threshold:** Keel says "$600+". The Wyoming library (verified) says the **1099-NEC threshold is $2,000 for 2026 payments**. Use the Wyoming library.
+  - **1099 threshold:** Keel says "$600+". The Wyoming library says the **1099-NEC threshold is $2,000 for 2026 payments** and **$2,100 for 2027 payments** (Rev. Proc. 2026-35, checked Jan 2, 2027). Use the Wyoming library.
 - **State filings:** annual report or franchise tax, state income tax, sales tax returns, and payroll returns. For DE, NV, OH, OR, TN, TX, and WA gross-receipts or franchise taxes, see `us-state-business-tax`.
 - **Calendar:** include only deadlines you can state from facts. Put anything guessed in the narrative marked "verify". Use the first upcoming occurrence of each deadline, with a reminder 7 days out.
 - **Bookkeeping:** one primary tool, a separate business card, and monthly reconciliation.
@@ -203,7 +203,7 @@ If the company already exists, don't recommend a new entity. Verify and complete
 - **ABC-test states** (CA under AB5, MA, NJ; IL for construction): failing any prong means W-2.
 - NY adds Freelance Isn't Free Act contract rules.
 - The contract label and the worker's preference don't decide classification. Recommend an employment attorney or PEO review.
-- Keel's 1099-NEC "$600+" is outdated for 2026; see the $2,000 threshold above.
+- Keel's 1099-NEC "$600+" is outdated; see the $2,000 (2026) and $2,100 (2027) thresholds above.
 
 ## Delaware franchise tax (Keel DE brief)
 - **C-corps:**
@@ -212,7 +212,7 @@ If the company already exists, don't recommend a new entity. Verify and complete
   - Keel's constants: Authorized Shares is $175 for up to 5,000 shares and $250 for 5,001–10,000, plus $85 per additional 10,000. APVC is $400 per $1M, with a $400 floor and a $200,000 cap. The annual report fee is $50.
   - Due **March 1**. Late means $200 plus 1.5% a month.
   - Sources: https://corp.delaware.gov/frtaxcalc/ and https://corp.delaware.gov/paytaxes/ (RV).
-- **LLCs, LPs, and GPs:** flat **$300 a year**, due **June 1**, with no annual report (https://corp.delaware.gov/llctax/, RV). General-Legal's instructions say $400, so verify.
+- **LLCs, LPs, and GPs:** flat **$400 a year**, due **June 1**, with no annual report. Verified Jan 2, 2027 on https://corp.delaware.gov/alt-entitytaxinstructions/: "All Domestic and Foreign Limited Liability Companies, Limited Partnerships, and General Partnerships formed or registered in Delaware are required to pay an annual tax of $400.00." Keel's $300 figure is outdated.
 
 ## Phase 7: Day-0 formation packet (Keel playbook 06)
 Combine the phases into one packet, in real-world order: entity before EIN, EIN before bank, and the 83(b) clock starting at stock issuance. Sections:
